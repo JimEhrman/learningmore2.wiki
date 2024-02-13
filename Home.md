@@ -14,9 +14,10 @@ Welcome to my Learning More Repository! I'm figuring out how to work with GitHub
 
 ## This is a long sentence to test out table of contents links
 Referencing a picture:
+![](https://github.com/JimEhrman/learningmore2/blob/19d64c6e785aa51f3bcc6381f48e82eb01a83eb0/sky%20panorama.JPG)
 
 ### Heading 3
-
+Refer to a video: 
 <a href="https://youtu.be/VUQgBPjGmAQ?si=8yx3Jya-z_C7cKGf">
 
 
