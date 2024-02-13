@@ -13,7 +13,11 @@ Welcome to my Learning More Repository! I'm figuring out how to work with GitHub
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## This is a long sentence to test out table of contents links
+Referencing a picture:
+
 ### Heading 3
+
+<a href="https://youtu.be/VUQgBPjGmAQ?si=8yx3Jya-z_C7cKGf">
 
 
 [jehrman@protonmail.com](mailto:jehrman@protonmail.com)
