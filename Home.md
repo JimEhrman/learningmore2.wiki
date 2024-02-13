@@ -14,4 +14,6 @@ Welcome to my Learning More Repository! I'm figuring out how to work with GitHub
 
 ## This is a long sentence to test out table of contents links
 ### Heading 3
+![](sky panorama.JPG)
+
 [jehrman@protonmail.com](mailto:jehrman@protonmail.com)
