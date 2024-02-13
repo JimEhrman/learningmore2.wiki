@@ -1,5 +1,9 @@
 Welcome to my Learning More Repository! I'm figuring out how to work with GitHub and Markdown
 
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [my topic title](#this-is-a-long-sentence-to-test-out-table-of-contents-links)
+
 # Heading 1
 
 | Information Type | Description| 
@@ -8,6 +12,6 @@ Welcome to my Learning More Repository! I'm figuring out how to work with GitHub
 | Task | Use to provide instructional information, answering the question, "how to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
+## This is a long sentence to test out table of contents links
 ### Heading 3
 [jehrman@protonmail.com](mailto:jehrman@protonmail.com)
