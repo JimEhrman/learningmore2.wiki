@@ -18,10 +18,10 @@ Referencing a picture:
 
 ### Heading 3
 Refer to a video: 
+
 <div align="left">
-
-[Apollo 11 Launch](<a href="https://youtu.com/watch/VUQgBPjGmAQ?si=8yx3Jya-z_C7cKGf">)
-
+<a href="https://www.youtube.com/watch?v=VUQgBPjGmAQ">
+<img src="https://img.youtube.com/vi/VUQgBPjGmAQ">
 </a>
 </div>
 [jehrman@protonmail.com](mailto:jehrman@protonmail.com)
