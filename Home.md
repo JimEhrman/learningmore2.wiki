@@ -19,6 +19,9 @@ Referencing a picture:
 ### Heading 3
 Refer to a video: 
 <div align="left">
-<a href="https://youtu.be/VUQgBPjGmAQ?si=8yx3Jya-z_C7cKGf">
-<img src="https://img.youtu.be/vi/VUQgBPjGmAQ?si=8yx3Jya-z_C7cKGf"style="width:100%,">
+
+[Apollo 11 Launch](<a href="https://youtu.com/watch/VUQgBPjGmAQ?si=8yx3Jya-z_C7cKGf">)
+
+</a>
+</div>
 [jehrman@protonmail.com](mailto:jehrman@protonmail.com)
