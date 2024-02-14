@@ -21,7 +21,7 @@ Refer to a video:
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=VUQgBPjGmAQ">
-<img src="https://img.youtube.com/vi/VUQgBPjGmAQ">
+<img src="https://img.youtube.com/vi/VUQgBPjGmAQ/0.jpg" style="wideth:100%,">
 </a>
 </div>
 [jehrman@protonmail.com](mailto:jehrman@protonmail.com)
